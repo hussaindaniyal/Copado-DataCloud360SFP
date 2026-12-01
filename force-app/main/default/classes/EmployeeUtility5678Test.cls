@@ -17,4 +17,9 @@ public class EmployeeUtility5678Test {
         System.assertEquals(28000, result);
     }
 
+    @isTest
+    static void testCalculateIncentive() {
+        Integer result = EmployeeUtility5678.calculateIncentive(30000);
+        System.assertEquals(34000, result);
+    }
 }
